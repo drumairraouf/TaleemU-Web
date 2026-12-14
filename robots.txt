@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://drumairraouf.github.io/EduVerse/sitemap.xml
